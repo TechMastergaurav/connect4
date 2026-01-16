@@ -1,0 +1,215 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+/* Page base */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+}
+
+/* Root app container – center everything */
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Join screen */
+.join-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Inputs & buttons */
+input {
+  padding: 10px;
+  width: 220px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 10px 18px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: none;
+  background: #1e90ff;
+  color: white;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #187bcd;
+}
+
+/* Game wrapper */
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Turn text */
+.turn {
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Board container */
+.board {
+  display: grid;
+  grid-template-columns: repeat(7, 60px);
+  grid-template-rows: repeat(6, 60px);
+  gap: 8px;
+  background: #0047ab;
+  padding: 14px;
+  border-radius: 14px;
+}
+
+/* Cells */
+.cell {
+  width: 60px;
+  height: 60px;
+  background: #000;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.cell:hover {
+  transform: translateY(-2px);
+}
+
+/* Player colors */
+.cell.red {
+  background: red;
+}
+
+.cell.yellow {
+  background: yellow;
+}
+
+/* Leaderboard */
+.leaderboard {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #1b1b1b;
+  border-radius: 10px;
+  min-width: 240px;
+  text-align: center;
+}
+
+.leaderboard h3 {
+  margin-bottom: 10px;
+}
+
+.leaderboard-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #333;
+}
+
+.leaderboard-row:last-child {
+  border-bottom: none;
+}
+
+/* Game ended screen */
+.game-ended {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 30px;
+  background: #1b1b1b;
+  border-radius: 14px;
+  min-width: 300px;
+}
+
+.game-ended h2 {
+  margin: 0;
+  color: #1e90ff;
+}
+
+.winner {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.match-leaderboard {
+  width: 100%;
+  padding: 15px;
+  background: #2b2b2b;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.match-leaderboard h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.rejoin-options {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.rejoin-options p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.rejoin-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 15px;
+  background: #2b2b2b;
+  border-radius: 10px;
+}
+
+.rejoin-status p {
+  margin: 0;
+}
+
+button:disabled {
+  background: #555;
+  cursor: not-allowed;
+}
+
+button:disabled:hover {
+  background: #555;
+}
+
+/* Match leaderboard inline (during game) */
+.match-leaderboard-inline {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #1b1b1b;
+  border-radius: 10px;
+  min-width: 240px;
+  text-align: center;
+}
+
+.match-leaderboard-inline h4 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+
